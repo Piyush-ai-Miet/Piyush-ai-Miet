@@ -3,6 +3,8 @@
 <div align="center">
   <img src="./assets/terminal-header.svg" width="100%" alt="Piyush Dhariwal — Offensive Security Researcher" />
   <br/>
+  <img src="./assets/ascii-face.svg" width="180" alt="Animated terminal ASCII face" />
+  <br/>
   <a href="https://www.linkedin.com/in/piyush-dhariwal69/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
