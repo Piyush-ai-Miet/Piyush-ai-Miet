@@ -20,6 +20,11 @@ Offensive Security Researcher focused on web application security, VAPT, OSINT, 
 - **NASA — Critical P1:** Recognized by NASA OCIO for a Critical P1 vulnerability; featured in the NASA Hall of Fame.
 - **CVE-2026-150508 — Softaculous RapidChat:** Information Exposure (CWE-200), CVSS v4.0 **6.9 — Medium**.
 
+### Leadership
+
+**Founder & Team Leader — BlackHat Comrade (CTF Team)**  
+Founded and lead a competitive offensive security CTF team, mentoring members in web exploitation, OSINT, and network penetration testing.
+
 ### Focus
 
 Web Application Security · VAPT · Vulnerability Research · OSINT · Threat Intelligence
